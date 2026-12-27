@@ -1,0 +1,6 @@
+{
+  "name": "doodla-skills",
+  "version": "0.1.0",
+  "description": "Personal agent skills by doodla.",
+  "skills": "./skills/"
+}

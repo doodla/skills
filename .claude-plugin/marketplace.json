@@ -1,0 +1,16 @@
+{
+  "name": "doodla",
+  "owner": {
+    "name": "doodla"
+  },
+  "plugins": [
+    {
+      "name": "doodla-skills",
+      "source": "./",
+      "description": "Personal agent skills by doodla."
+    }
+  ],
+  "metadata": {
+    "description": "Personal plugins by doodla."
+  }
+}
